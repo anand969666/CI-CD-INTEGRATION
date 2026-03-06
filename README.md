@@ -26,3 +26,16 @@ Furthermore, CI/CD supports the DevOps culture by encouraging collaboration betw
 Modern tools such as Jenkins, GitHub Actions, GitLab CI, CircleCI, and Azure DevOps have made CI/CD implementation easier and more accessible. These tools provide powerful automation features, pipeline visualization, and integration with various testing and deployment platforms. Organizations of all sizes can adopt CI/CD practices to improve their development process.
 
 In conclusion, CI/CD integration is a critical component of modern software engineering. It enables faster development cycles, higher code quality, and more reliable deployments. By automating testing and deployment processes, organizations can deliver software updates quickly while maintaining stability and security. As software systems continue to grow in complexity, CI/CD will remain an essential practice for ensuring efficient and scalable development workflows.
+<img width="812" height="516" alt="Image" src="https://github.com/user-attachments/assets/b7369ac6-054c-42f4-b2bc-457d6fa15ba2" />
+<img width="938" height="314" alt="Image" src="https://github.com/user-attachments/assets/67e7a175-36f2-49c1-a4a4-bfe07f59607e" />
+<img width="738" height="428" alt="Image" src="https://github.com/user-attachments/assets/07908343-c263-4bc3-b2ea-275f3364c517" />
+<img width="709" height="291" alt="Image" src="https://github.com/user-attachments/assets/0b75d213-7dc9-463b-8416-15cba7c0fb88" />
+<img width="955" height="391" alt="Image" src="https://github.com/user-attachments/assets/ed45bd36-a27f-4a12-ac85-8a8c9e8f5427" />
+<img width="888" height="689" alt="Image" src="https://github.com/user-attachments/assets/9c385407-5be3-4620-aeba-66ca8795362d" />
+<img width="856" height="317" alt="Image" src="https://github.com/user-attachments/assets/ab5058b5-708b-43dd-885e-f13d85b18c3b" />
+<img width="604" height="191" alt="Image" src="https://github.com/user-attachments/assets/1f42b4ba-f572-4ed9-bd0f-4b58829c9ce9" />
+<img width="377" height="483" alt="Image" src="https://github.com/user-attachments/assets/5ba63bde-acef-464b-b9e6-34d8aa71bc17" />
+<img width="753" height="144" alt="Image" src="https://github.com/user-attachments/assets/a8621367-6606-40e1-a622-6aa7fd4fd989" />
+<img width="936" height="568" alt="Image" src="https://github.com/user-attachments/assets/082e2f9e-43d2-4452-a728-63961d37eeb7" />
+<img width="220" height="435" alt="Image" src="https://github.com/user-attachments/assets/1dc03cb0-c7ce-4b30-a9fb-8691646290df" />
+<img width="965" height="622" alt="Image" src="https://github.com/user-attachments/assets/4f71d9fa-7ba9-4c5d-82cf-7ced50e86cd1" />
